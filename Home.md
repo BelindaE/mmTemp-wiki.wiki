@@ -23,8 +23,9 @@ The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to devel
 #### Jack's Labs
 * Develop logo and icon design
 * Architecture/Wireframes/UI/UX PoC development
+* Provide IT infrastructure 
 
-##### Native iOS User Application
+Native iOS User Application
 * A login screen supports Facebook, Google, and username/password 
 * A swipe menu containing navigation items
 * A map screen integrated with GPS location showing all Mimu venues 
@@ -34,8 +35,7 @@ The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to devel
 * A screen displaying order/account history 
 * A screen displaying payment methods.
 
-##### Web-Based Vendor Application
-* Build for a specific Android tablet
+Web-Based Vendor Application
 * A login page using username and password
 * A forgot password page
 * Navigation menu and shared header
@@ -44,7 +44,6 @@ The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to devel
 * For each of the 7 menu categories a page to display a list of items in the category
 * An order history page with date filters
 
-* Provide IT infrastructure 
 
 ## User interfaces
 ### Wireframe
