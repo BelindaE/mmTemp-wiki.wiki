@@ -151,17 +151,17 @@ For PoC, use screenshots to demonstrate the experience.
 * Email
 * Onboarding carousel
 
-## System architecture
+## System Architecture
 The PoC application consists of two components.
 * **iOS Application** - A self-contained application which runs on iPhones for public Users.
 * **Web-Based Application** - A website based application which runs over multiple browsers for Vendors.
 
-### Tech stack
+### Tech Stack
 #### _iOS Application_
 * [Swift 4](https://developer.apple.com/swift/) - Native iOS development language.
 * [Alamofire](https://github.com/Alamofire/Alamofire) - HTTP networking libarary for Swift.
 
-#### _Web-based Application_
+#### _Web-Based Application_
 * [Ionic Framework v3](https://ionicframework.com/docs/) - Framework for app building
 
 #### _External Integration Software Development Kits_
