@@ -6,7 +6,7 @@
 This is a living document for the Mimu app project. Important information and updates relating to the project will be available here.
 
 ## Objectives
-The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to develop a user understanding of product value proposition and an imitation of core functionality and user journey in the form of two apps, one for “Users” and one for “Vendors”. If successful, the PoC will then iterate to offer the MVP products to a small group of Mimu customers across Perth, which will involve a User group and Vendor group. 
+The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to develop a user understanding of product value proposition and an imitation of core functionality and user journey in the form of two apps, one for “Users” and one for “Vendors”. If successful, the PoC will then iterate to the next phase to include functionality.  to offer the MVP products to a small group of Mimu customers across Perth, which will involve a User group and Vendor group. 
 
 ## Scope of work
 ### Actors
@@ -57,99 +57,6 @@ Full design can be found in [Zeplin](https://zpl.io/29N0OAy).
 
 The full Functional Specification can be seen in [MimuFunctionalSpec].  A summary of the requirements is given below.
 
-### 1. Registration and sign in
-* Connect with FB or Google
-* Connect Wearable (Fitbit or apple watch) and/or other health apps (eg strava, health kit etc)
-* Include username and password registration and sign in
-* Take a [myfiziq](https://itunes.apple.com/au/app/myfiziq-measure-compare-track/id1037228216?mt=8) photo (optional)
-
-### 2. Navigation menu
-* Dashboard
-* Wealth
-* Health
-* Goals 
-* Wallet
-* More
-  * Earn More
-  * Coaching
-  * Market Place
-  * Settings (phase 2)
-  * Support (phase 2)
-
-### 3. Dashboard
-Review the [Datum](https://app.datum.org/) app for ideas.
-* During early customer acquisition we will be ‘giving’ users tokens (with a USD value) but then they can be ‘lost’ if they don’t achieve the ‘AI’ health goals set for them 
-* We see this page mainly as a visual of total WLTH tokens, the value of the token in USD and number of ‘tradeable’ tokens
-* The AI coach will set a number of personalised of 12-week goals
-* The goals and a visual completion amount should be displayed
-* wHealth maximisation score (like the linked in profile). eg 33% complete (click here to connect more and earn more, invite friends, connect FB, connect Strava etc)
-
-### 4. Wealth
-* Total WLTH coins earned/lost (1m/3m/6m/12m)
-* Total USD $ value from data earning (1m/3m/6m/12m)
-* Projected WLTH coins (1m/3m/6m/12m) (Phase 2)
-* Data leaderboards 
-* Increase data earnings +
-
-### 5. Health
-* Message from the coach (Your future self avatar pic with a written recipe of what you need to do this week)
-* Total steps, distance
-* Avg steps, active mins, mind rating, sleep quantity
-* Personal best
-* Avatar results – circumference measurements, visceral fat
-* Data leaderboards based on health score
-* Any other data available 
-
-### 6. Goals
-* Current live goals (extended detail from the Dashboard)
-* Goals achieved
-* Goals missed
-* Goals leaderboard (Phase 2)
-* Challenge my friend to a goal (Pooled token reward – winner takes all) (Phase 2)
-
-### 7. Wallet
-* Sell WLTH coin– connect to exchange
-* Sell for Fiat?
-
-### 8. Earn more
-* Connect Wearable - Fitbit and Apple Watch (Earn 100 coins)
-* Connect other apps –  Apple HealthKit, Strava, Map My Run, MyFitnessPal (Earn 100 coins)
-* Connect your FB/Google/ Instagram/YTube/ Twitter (Earn 150 coins)
-* Challenge your mates to a goal (Earn ? coins)
-* Refer friends (Earn 20 coins)
-* Opt-in advertising (Earn 50 coins)
-* Opt-in questionnaires (Earn 50 coins)
-
-### 9. Coaching (Phase 2)
-* HealthBot plugin?
-* Expert teleconsultation plug in and chat with health professionals paid for by WLTH coin
-** Wellness Experts
-** Doctors
-* Personalised push notification messages (based on data)
-
-### 10. Marketplace
-For PoC, use screenshots to demonstrate the experience.
-* Wearable purchase
-* New Avatar
-* Health coaching 
-* Gym membership
-* Personal training
-* Health Insurance 
-* Health eats
-
-### 11. Settings (Phase 2)
-* Name
-* Age
-* Language
-* Photo
-* University (or faculty/degree…)
-* City
-* Sign Out
-
-### 12. Support (phase 2)
-* FAQ
-* Email
-* Onboarding carousel
 
 ## System Architecture
 The PoC application consists of two components.
