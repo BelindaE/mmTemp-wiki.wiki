@@ -152,8 +152,9 @@ For PoC, use screenshots to demonstrate the experience.
 * Onboarding carousel
 
 ## System architecture
-The PoC application only consists of one component.
-* **iOS application** - A self-contained application which runs on iPhones.
+The PoC application consists of two components.
+* **iOS Application** - A self-contained application which runs on iPhones for public Users.
+* **Web-Based Application** - A website based application which runs over multiple browsers for Vendors.
 
 ### Tech stack
 #### _iOS Application_
