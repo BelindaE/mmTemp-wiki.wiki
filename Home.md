@@ -6,7 +6,7 @@
 This is a living document for the Mimu app project. Important information and updates relating to the project will be available here.
 
 ## Objectives
-The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to develop a user understanding of product value proposition and an imitation of core functionality and user journey in the form of two apps, one for “Users” and one for “Vendors”. If successful, the PoC will then iterate to offer the MVP product to a small group of Mimu customers across Perth, which will involve a User group and Vendor group. 
+The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to develop a user understanding of product value proposition and an imitation of core functionality and user journey in the form of two apps, one for “Users” and one for “Vendors”. If successful, the PoC will then iterate to offer the MVP products to a small group of Mimu customers across Perth, which will involve a User group and Vendor group. 
 
 ## Scope of work
 ### Actors
