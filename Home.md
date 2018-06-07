@@ -24,7 +24,7 @@ The full Scope of Works can be seen in [Scope of Works]().
 
 ## 3.0 User interfaces
 ### 3.1 Logo and Icon Design
-![Logo]
+![Logo]()
 ### 3.2 Wireframe
 ![Wireframe]()
 ### 3.3 Design
