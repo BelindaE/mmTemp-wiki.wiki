@@ -25,7 +25,7 @@ The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to devel
 * Architecture/Wireframes/UI/UX PoC development
 * Provide IT infrastructure 
 
-Native iOS User Application
+#### _Native iOS User Application_
 * A login screen supports Facebook, Google, and username/password 
 * A swipe menu containing navigation items
 * A map screen integrated with GPS location showing all Mimu venues 
@@ -35,7 +35,7 @@ Native iOS User Application
 * A screen displaying order/account history 
 * A screen displaying payment methods.
 
-Web-Based Vendor Application
+#### _Web-Based Vendor Application_
 * A login page using username and password
 * A forgot password page
 * Navigation menu and shared header
