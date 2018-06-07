@@ -156,14 +156,14 @@ The PoC application only consists of one component.
 * **iOS application** - A self-contained application which runs on iPhones.
 
 ### Tech stack
-iOS Application
+#### _iOS Application_
 * [Swift 4](https://developer.apple.com/swift/) - Native iOS development language.
 * [Alamofire](https://github.com/Alamofire/Alamofire) - HTTP networking libarary for Swift.
 
-Web-based Application
+#### _Web-based Application_
 * [Ionic Framework v3](https://ionicframework.com/docs/) - Framework for app building
 
-External Integration Software Development Kits
+#### _External Integration Software Development Kits_
 * [FBDSKLoginKit](https://cocoapods.org/pods/FBSDKLoginKit) - Facebookbook SDK for iOS.
 * [GoogleSignIn](https://cocoapods.org/pods/GoogleSignIn) - Google sign-in SDK for iOS.
 * [iOSGoogleMap]( https://cocoapods.org/pods/GoogleMaps) - Google Maps SDK for iOS
