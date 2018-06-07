@@ -6,7 +6,7 @@ The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to devel
 
 ## 2.0 Scope of work
 ### 2.1 Actors
-![Actors](https://github.com/mimuapp/wiki/blob/master/Actors.jpg)
+![Actors]()
 * **Mimu team** - David, Mark and AJ
 * **Jacks Labs** - Perth based software and application developer
 
@@ -20,16 +20,17 @@ The Proof of Concept (PoC) purpose is to collaborate with the Mimu team to devel
 * Develop logo and icon design
 * Architecture/Wireframes/UI/UX PoC development
 * Provide IT infrastructure 
+The full Scope of Works can be seen in [Scope of Works]().
 
 ## 3.0 User interfaces
 ### 3.1 Logo and Icon Design
 ![Logo]
 ### 3.2 Wireframe
-![Wireframe](https://github.com/jackslabs/wellth-wiki/blob/master/wireframe.png)
+![Wireframe]()
 ### 3.3 Design
-![Design](https://github.com/jackslabs/wellth-wiki/blob/master/Design.jpg)
+![Design]()
 
-Full design can be found in [Zeplin](https://zpl.io/29N0OAy).
+Full design can be found in [Zeplin]().
 
 ## 4.0 Application Features
 
@@ -79,8 +80,8 @@ The PoC application consists of two components.
 * [iOSGoogleMap]( https://cocoapods.org/pods/GoogleMaps) - Google Maps SDK for iOS
 
 ### 5.2 Infrastructure
-*  The Mimu User and Vendor apps will be available through TestFlight when they have reached testing phase. 
+*  The Mimu User app will be available through TestFlight when it have reached testing phase.  Vendor app TBC.
 
 ## 6.0 References
-1.	[Original scope](https://github.com/)
+1.	[Original Scope](https://github.com/)
 2.	[Mimu Functional Specifications]()<br>
